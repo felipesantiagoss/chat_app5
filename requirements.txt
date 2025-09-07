@@ -1,0 +1,7 @@
+flask==2.3.3
+flask_sqlalchemy==3.0.5
+flask_login==0.6.3
+flask_socketio==5.3.6
+gunicorn==21.2.0
+gevent==22.10.2
+greenlet==2.0.2
